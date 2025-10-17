@@ -1,0 +1,186 @@
+<!-- ============================================
+SIGN QUIZ APP - MAIN HTML FILE
+Contains the full structure of the quiz:
+- Start screen
+- Quiz interface
+- Result summary
+- Footer attribution
+============================================= -->
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sign Quiz Protocol</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- ===== Background Image Container ===== -->
+    <div class="background"></div>
+
+    <!-- ===== Start Screen ===== -->
+    <div class="quiz-container">
+      <!-- Start Screen -->
+      <div id="quiz-header" class="card">
+        <img src="img/Sign color.jpg" alt="Quiz Logo" class="start-image" />
+        <h1 id="quiz-title">Sign Quiz Protocol</h1>
+        <button id="start-btn">Start Quiz</button>
+      </div>
+
+      <!-- Quiz Box -->
+      <div id="quiz-box" class="hidden card">
+        <h2 id="question-counter"></h2>
+        <h2 id="question-text"></h2>
+        <div id="options-container"></div>
+      </div>
+
+      <!-- Result Box -->
+      <div id="result-box" class="hidden card">
+        <h2>Quiz Summary</h2>
+        <p id="score-text"></p>
+        <p id="correct-text"></p>
+        <p id="wrong-text"></p>
+        <a id="share-link" href="#" target="_blank" class="share-btn"
+          >Share on <span class="x-logo">X</span></a
+        >
+      </div>
+
+      <!-- Questions embedded in HTML -->
+      <ul id="questions-list" class="hidden">
+        <li data-answer="1">
+          What key issue limits nations’ blockchain adoption?
+          <span>Lack of technological infrastructure</span>
+          <span>Concerns over control, privacy, and sovereignty</span>
+          <span>High implementation costs</span>
+        </li>
+        <li data-answer="1">
+          What does the SIGN framework primarily focus on?
+          <span>Cryptocurrency trading and investment</span>
+          <span>Sovereign digital asset management and distribution</span>
+          <span>Blockchain-based social media platforms</span>
+        </li>
+        <li data-answer="1">
+          What key benefit does blockchain offer for governance?
+          <span>Higher costs and complexity</span>
+          <span>Transparency, security, and efficiency</span>
+          <span>Reduced operational control</span>
+        </li>
+        <li data-answer="1">
+          What is the purpose of the SIGN Stack’s dual blockchain?
+          <span>Enable gaming and entertainment apps</span>
+          <span>Balance transparency and privacy for governments</span>
+          <span>Eliminate all regulatory oversight</span>
+        </li>
+        <li data-answer="0">
+          What are the two approaches in the SIGN Stack architecture?
+          <span>Public and Private Blockchain approaches</span>
+          <span>Centralized and Decentralized Databases</span>
+          <span>Open and Closed Source Systems</span>
+        </li>
+        <li data-answer="1">
+          What does the Sovereign Layer 2 Chain inherit from Layer 1?
+          <span>User interface and design</span>
+          <span>Security properties and integrity guarantees</span>
+          <span>Marketing and branding tools</span>
+        </li>
+        <li data-answer="1">
+          What blockchain framework powers the SIGN Stack’s private CBDC
+          network?
+          <span>Ethereum</span>
+          <span>Hyperledger Fabric</span>
+          <span>Solana</span>
+        </li>
+        <li data-answer="0">
+          What is the purpose of the dual CBDC model?
+          <span>Separate wholesale and retail financial operations</span>
+          <span>Merge all payment channels into one</span>
+          <span>Eliminate commercial bank participation</span>
+        </li>
+        <li data-answer="1">
+          What enables value transfer between CBDC and stablecoin systems?
+          <span>Centralized banking server</span>
+          <span>Sophisticated bridging infrastructure</span>
+          <span>Manual conversion process</span>
+        </li>
+        <li data-answer="2">
+          Who controls CBDC-stablecoin exchange rates in the bridge system?
+          <span>Commercial banks</span>
+          <span>Citizens</span>
+          <span>Central bank</span>
+        </li>
+        <li data-answer="0">
+          What is the main purpose of the Sign Protocol?
+          <span>Create, verify, and manage cryptographic attestations</span>
+          <span>Store transaction fees on-chain</span>
+          <span>Facilitate blockchain mining operations</span>
+        </li>
+        <li data-answer="1">
+          What ensures privacy during on-chain identity verification?
+          <span>Public data disclosure</span>
+          <span>Zero-knowledge proofs</span>
+          <span>Manual document submission</span>
+        </li>
+        <li data-answer="1">
+          What does Sign Protocol use to create universal digital identities?
+          <span>Social media profiles</span>
+          <span
+            >Government-issued credentials like passports or national IDs</span
+          >
+          <span>Third-party email verification</span>
+        </li>
+        <li data-answer="1">
+          How does Sign Protocol ensure voter privacy in digital elections?
+          <span>Manual ballot counting</span>
+          <span>Zero-knowledge proofs</span>
+          <span>Public identity disclosure</span>
+        </li>
+        <li data-answer="0">
+          What is the main function of TokenTable?
+          <span>Issue and distribute government assets</span>
+          <span>Store voter identities</span>
+          <span>Manage blockchain mining</span>
+        </li>
+        <li data-answer="1">
+          How does TokenTable ensure distributions reach correct recipients?
+          <span>Random selection</span>
+          <span>Identity-linked targeting with verified attributes</span>
+          <span>Manual paper-based verification</span>
+        </li>
+        <li data-answer="0">
+          How does the SIGN Stack reduce government administrative costs?
+          <span>Automation of routine processes</span>
+          <span>Hiring more staff</span>
+          <span>Outsourcing to private firms</span>
+        </li>
+        <li data-answer="1">
+          What enables cross-border economic efficiency in the SIGN framework?
+          <span>Manual reconciliation of assets</span>
+          <span>Standardized identity and asset formats</span>
+          <span>Limiting international transactions</span>
+        </li>
+        <li data-answer="1">
+          What type of security does Sovereign Infrastructure implement?
+          <span>Single-layer only</span>
+          <span>Multi-layer security</span>
+          <span>No formal security</span>
+        </li>
+        <li data-answer="0">
+          What are the three components of the SIGN Stack?
+          <span>Sovereign Chain, Sign Protocol, TokenTable</span>
+          <span>Layer 1, Layer 2, Layer 3</span>
+          <span>Public Ledger, Private Ledger, API</span>
+        </li>
+      </ul>
+    </div>
+
+    <!--  === Share on X (Twitter) === -->
+    <footer class="footer">
+      Built with ❤️ for the Sign-Quiz community
+      <a href="https://x.com/musty0411" target="_blank" class="footer-link"
+        >@musty0411</a
+      >
+    </footer>
+
+    <script src="sign-quiz.js"></script>
+  </body>
+</html>
